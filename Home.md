@@ -17,7 +17,8 @@ Linux client library provides commands that can be used on a remote system witho
 
 Develop your own client libraries and take full advantage of this probe.
 
-About MorseCode Incorporated
+
+### About MorseCode Incorporated
 Proven experience developing extensions to the CA Unified Infrastructure Management (UIM) platform that increase your return on investment in UIM.  MorseCode is an accepted member of the CA Technology Partner Program. 
 More on LinkedIn:  https://www.linkedin.com/in/morsecodeinc
 
